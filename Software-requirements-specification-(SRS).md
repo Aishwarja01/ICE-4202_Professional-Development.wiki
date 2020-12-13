@@ -217,7 +217,7 @@ To ensure no data is lost in case the user decides to change devices or if the u
 **SRS:**\
 A software requirements specification (SRS) is a description of a software system to be developed. The
 software requirements specification lays out functional and non-functional requirements, and it may include a
-set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+set of use cases that describe user interactions that the software must provide to the user for perfect interaction.\
 **Framework:**\
 A software framework is an abstraction in which software providing generic functionality can
 be selectively changed by additional user-written code, thus providing application-specific software.
