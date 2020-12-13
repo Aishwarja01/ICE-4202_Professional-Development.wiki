@@ -1,9 +1,9 @@
-## Chapter 1
-# Introduction
-### 1.1 Purpose
+== Chapter 1
+= Introduction
+=== 1.1 Purpose
 The purpose of designing the "Professional Development" is to give the job seekers a platform for finding a right and a satisfactory job according to their qualification. It also connects the job seekers with the major agencies. It also provides a job portal for Job Seekers to submit their CVs and apply for job posting and Employer can select the best Employees from Available CV based on their payment option selection. This is basically a Job portal where job Seeker applies for jobs and employer post jobs and select prospective applicant. The job portal is prepared to provide all categories of jobs and help to get various types of jobs. The main purpose of the job portal is to provide the facility to job seekers for getting a quick job. So, it enables applicants to search for jobs conveniently and to enable employers to find suitable candidates.
 
-### 1.2 Intended Audience
+=== 1.2 Intended Audience
 * System Analyst Designer
 * Project Developer
 * Project Panel
