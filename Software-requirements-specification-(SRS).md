@@ -32,7 +32,7 @@ The Software Requirements Specification captures all the requirements in a singl
 ### 1.5 Risk Definition
 1. For unstable network connection, uploading CV, posting job circular, collecting CV can be disrupted.
 2. Too many server requests is not controllable for the server.
-3. Too much users at the same time can cause server traffic.
+3. Too many users at the same time can cause server traffic.
 
 ## Chapter 2
 # Overall Description
@@ -52,8 +52,8 @@ Job seekers will use this application for getting up-to-date job posts and apply
 * Platform: Python, Django Framework.
 
 ### 2.4 Constraints
-* The developed system must work in window and Linux.
-* The developed system must work in mobile phone.
+* The developed system must work in Windows and Linux.
+* The developed system must work on mobile phones.
 * We have to develop the application in Python language.
 * We have to finish the project within 3 months.
 
@@ -82,7 +82,7 @@ user will be directed to the login page\
 **(b) Failure**\
 –Email not match with regex, show error: Please provide a valid email\
 –Password is less than 6 digits, show error: Password must include at least 6 digits time.\
-–Any field left blank, shows an error: All the fields must be filled up.
+–Any field left blank, show error: All the fields must be filled up.
 
 
 2. **As a** user\
@@ -117,7 +117,7 @@ user will be directed to the login page\
 **(b) Failure:**\
 -Old password may not match with the given password [now], show error: Please provide your old password correctly.\
 -New password is less than 6 digits, show error: Password must include at least 6 digits time.\
--Any field left blank, show error: All the fields must be filled up.
+-Any field left blank, shows error: All the fields must be filled up.
 
 ### 3.1.1 Jobseeker perspective
 1. **As a** Jobseeker\
@@ -148,3 +148,76 @@ user will be directed to the login page\
 –Click on "Apply Easily".\
 -Choose your recent CV.\
 -Click on "Apply".
+
+
+### 3.1.2 Job provider perspective
+1. **As a** Job provider\
+**I want to** post for new jobs.\
+**So that,** I can get a decent candidate.\
+**Confirmation:**\
+-Open the homepage\
+–Click on "Add Jobs" tab\
+–Edit the add job field\
+-Click on "Post".
+
+2. **As a** Jobprovider\
+**I want to** view the application progress.\
+**So that,** I can keep track of the candidates applying.\
+**Confirmation:**\
+-Open the homepage\
+–Click on "Added jobs" tab\
+-Click on particular job\
+–Click on "candidates"
+-Job provider now can view the candidates.
+
+3. **As a** Jobprovider\
+**I want to** collect the CVs.\
+**So that,** I can make my decisions about a particular candidate.\
+**Confirmation:**\
+-Open the homepage\
+–Click on "Added jobs" tab\
+-Click on particular job\
+–Click on "candidates\
+–Click on "CV Bank"\
+-Job provider now can collect the CVs.
+
+4. **As a** Jobprovider\
+**I want to** edit my profile.\
+**So that,** I can show the applicants the details about my organization.\
+**Confirmation:**\
+-Open the homepage\
+–Click on "Profile" tab\
+–Jobseekers can then view the previously saved version of their profile.\
+–They can also update their personal information.
+
+### 3.2 Non Functional Requirements
+
+**Performance Requirements**\
+The requirements in this section provide a detailed specification of the user interaction with the software and measurements placed on the system performance.
+* The system must not accumulate high numbers of users without any fault.
+* Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+* The search feature should be prominent and easy to find for the user.
+* The results displayed in the list view should be user friendly and easy to understand. Selecting an element in the result list should only take one click.
+* If the system loses the connection to the Internet, the user should be informed. 
+
+**Safety Requirements**\
+To ensure no data is lost in case the user decides to change devices or if the user’s device is extensively damaged all data will be stored in cloud storage. This will allow safe storage and easy accessibility from anywhere.
+
+**Security Requirements**
+* System will use a secure database.
+* The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
+
+**Error handling**
+* OS must handle expected or non-expected errors in ways that prevent loss of information and a long downtime period.
+
+
+# Appendices
+### Appendix A
+## Glossary
+**SRS:**\
+A software requirements specification (SRS) is a description of a software system to be developed. The
+software requirements specification lays out functional and non-functional requirements, and it may include a
+set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+**Framework:**\
+A software framework is an abstraction in which software providing generic functionality can
+be selectively changed by additional user-written code, thus providing application-specific software.
